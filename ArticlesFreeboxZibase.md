@@ -1,7 +1,8 @@
-# Actions sur la freebox a partir de la Zibase
-contexte : Ma femme désirait que le wifi de la freebox soit désactivé la nuit lorsqu'il n'est pas utile. j'ai donc décidé de le couper de 0h00 a 06h59 les nuit de semaine (du lundi au vendredi matin).
+# Actions sur la freebox à partir de la Zibase
+  
+**contexte :** Ma femme désirait que le wifi de la freebox soit désactivé la nuit lorsqu'il n'est pas utile. j'ai donc décidé de le couper de 0h00 a 06h59 les nuit de semaine (du lundi au vendredi matin).
 
-pour se faire, j'ai programmé les scénarios suivants :
+Pour se faire, j'ai programmé les scénarios suivants :
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/freebox-zibase-1.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/freebox-zibase-1.png)
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/freebox-zibase-5.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/freebox-zibase-5.png)
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/freebox-zibase-2.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/freebox-zibase-2.png)
