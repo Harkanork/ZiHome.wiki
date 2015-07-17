@@ -3,7 +3,7 @@
 ZiHome est une interface utilisateur domotique pour la Zibase.
 
 ## Téléchargements
-  * Version courante : [V1.3](https://github.com/Harkanork/ZiHome/archive/V1.3.zip) ([https://code.google.com/p/interface-utilisateur-domotique-zibase/wiki/PageChangeLog#1.3 Nouveautés])
+  * Version courante : [V1.3](https://github.com/Harkanork/ZiHome/archive/V1.3.zip) ([[Nouveautés|PageChangeLog#13]])
   * Version précédente : [V1.2](https://github.com/Harkanork/ZiHome/archive/V1.2.zip)
 
 ## Gestion des valeurs des capteurs sous forme de courbes
