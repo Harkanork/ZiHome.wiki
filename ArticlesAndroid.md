@@ -1,7 +1,5 @@
 #Localisation GPS android / Google now avec ZiHome
 
-# Localisation GPS android / Google now avec ZiHome
-
 Attention, la géolocalisation Android utilise le service de Google now. Ce service permet d’activer un maximum de 100 requêtes par jour gratuites. Si vous désirez générer plus de 100 requêtes par jours, ce service est payant. Un abonnement Business permet de réaliser un nombre de requêtes plus important. Attention donc aux attributs sleep\_base et sleep\_coef.
 
 Pour activer la géolocalisation Android, vous devez :
