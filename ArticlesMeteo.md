@@ -22,12 +22,12 @@ Puis on prend la valeur de notre ville dans l'URL.
 
 Maintenant vous avez tout ce qu'il faut pour renseigner les champs lors l'installation ou pour configurer le code de la ville dans les paramètres.
 
-> # Paramétrage
+# Paramétrage
 
-Connectez vous en mode administrateur, puis allez dans **l'onglet paramètres**. Renseignez la valeur de votre ville dans la case **meteo ville**.
+Connectez vous en mode administrateur, puis allez dans **l'onglet paramètres**. Renseignez la valeur de votre ville dans la case **meteo ville**.  
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/param_meteo.jpg](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/param_meteo.jpg)
 
-> # Création des sondes virtuelles
+# Création des sondes virtuelles
 
 Dans le configurateur de la zibase, il faut créer 2 sondes comme décrit ci-dessous. Le nom des sondes doit être OS suivit du code inscrit dans les paramètres **meteo sonde temperature** et **meteo sonde vent**.
 
@@ -35,7 +35,7 @@ Dans le configurateur de la zibase, il faut créer 2 sondes comme décrit ci-des
 
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/weather_vent.jpg](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/weather_vent.jpg)
 
-> # Configuration de l'icone météo
+# Configuration de l'icone météo
 
 Connectez vous en mode administrateur, puis allez dans **l'onglet paramètres**.
 
