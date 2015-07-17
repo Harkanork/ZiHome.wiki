@@ -80,11 +80,12 @@ En cours de développement …<br>
 <br>
 <br>
 <br>
-<h2>Iphone</h2>
-<a href='ArticlesiPhone.md'>iPhone</a>
+<h2>iPhone</h2>
+[[iPhone|ArticlesiPhone]]
 
 <h2>Android</h2>
-<a href='ArticlesAndroid.md'>Android</a>
+[[Android|ArticlesAndroid]]
+
 <h2>Gérer les sondes</h2>
 Ici on gère les différentes sondes.<br>
 <br>
