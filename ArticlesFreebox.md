@@ -2,7 +2,7 @@
 
 # Introduction
 
-les fonctions implémentées sont les suivantes :
+Les fonctions implémentées sont les suivantes :
   * affichage du statut de WIFI
   * affichage du statut de votre connexion internet
   * affichage de la version du firmware
