@@ -9,6 +9,8 @@ Maintenant vous pouvez commencer à affecter capteurs, actionneurs etc …
 **Dans cette notice, tous les noms des actionneurs, précipitation etc …  sont des exemples !
 À vous de l’adapter à votre convenance bien sûr.**
   
+## Connexion
+
 Une fois sur l’interface web, on se retrouve avec ce menu. Connectez vous à l’interface.  
 Nom utilisateur : **Admin**     Mot de pass : **secret**    (par défaut)
  
