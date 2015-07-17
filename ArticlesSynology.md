@@ -1,7 +1,3 @@
-# Sommaire
-
-
-
 # Pré-requis
 
 Avant de commencer l’installation, voici la liste des outils dont vous aurez besoin :
