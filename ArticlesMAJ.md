@@ -1,12 +1,4 @@
-#Howto Update.
-
-# Introduction
-
-Comment mettre à jour ZiHome.
-
-
-# Détails
-
+# Procédure de mise à jour de ZiHome
   * Télécharger l'archive de la dernière version de ZiHome
   * Ecraser les fichiers se trouvant dans le dossier www
   * Importer les fichiers sql se trouvant dans le dossier www/sql/updateX.sql pour aller de la version courante à la nouvelle nouvelle (à l'aide de phpMyAdmin)
