@@ -1,6 +1,9 @@
 Voici la listes des corrections et des nouveautés par version.
 
 
+# 1.4
+
+  * Général : Migration vers GitHub
 
 # 1.3
 
