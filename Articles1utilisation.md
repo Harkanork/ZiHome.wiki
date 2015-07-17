@@ -1,4 +1,4 @@
-Réglage rapide de l’application
+# Réglage rapide de l’application
 Lors de la première installation, il faut régler l’interface ZiHome, je vais vous indiquer ce qu’il faut paramétrer pour bien commencer.
   * Changer le nom et/ou mot de passe du compte admin    (dans l’onglet Utilisateur)
   * Affecter les protocoles  (dans l’onglet protocoles)  désactiver les protocoles non utilises
@@ -8,15 +8,19 @@ Maintenant vous pouvez commencer à affecter capteurs, actionneurs etc …
 
 **Dans cette notice, tous les noms des actionneurs, précipitation etc …  sont des exemples !
 À vous de l’adapter à votre convenance bien sûr.**
-
-Une fois sur l’interface web, on se retrouve avec ce menu.
-Connecter vous a l’interface.
-**Les images du menu haut ci-dessous peuvent changer suivant les modules activés ou non.**
-> Nom utilisateur : **Admin**     Mot de pass : **secret**    (par défaut)
+  
+Une fois sur l’interface web, on se retrouve avec ce menu. Connectez vous à l’interface.  
+Nom utilisateur : **Admin**     Mot de pass : **secret**    (par défaut)
+ 
+**Les images du menu haut ci-dessous peuvent changer suivant les modules activés ou non.**  
 <br> <img src='http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/bandeau.jpg' /> <br>
-On accède à ce menu, avec une icône Administration pour administrer le site. Trois autres icones apparaissent aussi, Thermostat et calendrier et camera, <b>Pour une question de sécurité elles ne sont accessible uniquement une fois connecter.</b>
+
+On accède à ce menu, avec une icône Administration pour administrer le site. Trois autres icones apparaissent aussi : Thermostat, calendrier et camera.  
+<b>Pour une question de sécurité, elles ne sont accessible uniquement qu'une fois connectée.</b>
+
 <br> <img src='http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/bandeau_a.jpg' /> <br>
-Cliquer sur l’icône administration, vous aurez un menu à gauche comme ci-dessous, nous allons le détailler.<br>
+  
+Cliquez sur l’icône Administration. Vous aurez un menu à gauche, comme ci-dessous, que nous allons le détailler.<br>
 <br> <img src='http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/administration.jpg' /> <br>
 <h2>Gérer les pièces</h2>
 Ici on gère les pièces, passage obligatoire pour y affecter une sonde, ou un actionneur ou autres …<br>
