@@ -20,21 +20,19 @@ Votre plan doit être fonctionnel
 
 ![http://img4.hostingpics.net/pics/926004actioneurs.jpg](http://img4.hostingpics.net/pics/926004actioneurs.jpg)
 
-| Nom | Nom de l'actionneur remonté de votre zibase |
-|:----|:---------------------------------------------|
-| Pièce | Spécifier la pièce ou vous désirez insérer votre actionneur |
-| Type | Choisir le type d'actionneur (ON | ON-OFF | Dimable |
+- **Pièce :** Spécifier la pièce ou vous désirez insérer votre actionneur
+- **Type :**  Choisir le type d'actionneur (ON | ON-OFF | Dimable)
+- **Droite :**  Décalage de l'icône actionneur de "n" pixel sur la droite
+- **Bas :**  Décalage l'icône actionneur de "n" pixel sur le bas
+- **Icone :**  Cocher pour afficher dans le plan
+- **Texte :**  Affiche le libellé de l'actionneur en complément de l'icône
+- **Batterie :**  Affiche l'état de la batterie dans le menu batterie
+- **Ordre :**  Spécifier l'ordre d'affichage de l'actionneur, dans la page **Actionneurs**
+- **Date de changement batterie :**  Spécifier la date du dernier changement de batterie
+- **Libellé :**  Spécifier un libellé pour votre actionneur
+- **Valider :**  Pour valider la ligne, suite a une modification
+- **Supprimer :**  Pour supprimer l'actionneur de ZiHome
 
-| Droite | Décalage de l'icône actionneur de "n" pixel sur la droite |
-| Bas | Décalage l'icône actionneur de "n" pixel sur le bas  |
-| Icone | Cocher pour afficher dans le plan            |
-| Texte | Affiche le libellé de l'actionneur en complément de l'icône |
-| Batterie | Affiche l'état de la batterie dans le menu batterie |
-| Ordre | Spécifier l'ordre d'affichage de l'actionneur, dans la page **Actionneurs**|
-| Date de changement batterie | Spécifier la date du dernier changement de batterie |
-| Libellé | Spécifier un libellé pour votre actionneur |
-| Valider | Pour valider la ligne, suite a une modification |
-| Supprimer | Pour supprimer l'actionneur de ZiHome        |
-
-N'oublier pas de cliquer sur valider pour sauvegarder vos modification.
-Ne modifier qu'une ligne à la fois.
+# Tips 
+N'oubliez pas de cliquer sur valider pour sauvegarder vos modification.  
+Ne modifiez qu'une ligne à la fois.
