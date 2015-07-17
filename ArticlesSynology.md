@@ -17,7 +17,7 @@ Le NAS doit ensuite être configuré avec les paramètres suivants :
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology3.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology3.png)
   * Liste des options à cocher dans panneau de configuration/services web onglet Paramètre PHP et dans personnaliser PHP open\_basedir,  ajouter à la fin le texte  :/volume1/Scripts/InterfaceZibase/
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology4.jpg](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology4.jpg)
-  * Activation des extensions PHP dans panneau de configuration/services web onglet Paramètres PHP cliquer sur « Sélectionner PHP extension » puis cocher les options comme indiqué :
+  * Activation des extensions PHP dans panneau de configuration/services web onglet Paramètres PHP cliquer sur « Sélectionner PHP extension » puis cocher les options comme indiqué :  
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology5.jpg](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology5.jpg)
   * Créer un dossier partagé où se trouvera le répertoire bin, panneau de configuration/ dossier partagé/créer puis attribuer les droits de lecture et écriture aux personnes souhaitées:
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology6.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology6.png)
@@ -52,7 +52,7 @@ $base = 'zibase'; // Il s'agit du nom de la base Mysql associé à votre interfa
 
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology11.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology11.png)
 
-> Une fois que le terminal s’ouvre, suivre cette procédure :
+Une fois que le terminal s’ouvre, suivre cette procédure :
   * Se connecter avec
     * Login as : root
     * root@votreNAS password: motdepasseadministrateur
@@ -71,8 +71,3 @@ En cas de mise à jour du site suite à une évolution, vous serez peut être am
   * Ouvrir la base de données qui a été créé précédemment.
   * Cliquer sur l’onglet Importer, parcourir le fichier www/sql/updatex.sql, laisser les options par défaut et exécuter :
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology10.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology10.png)
-
-Merci à Chric pour la contribution pour cette documentation.
-Merci à Sdo pour son script de remonter d'info.
-
-n'hésitez pas à nous proposer vos expériences d'installation ou d'utilisation.
