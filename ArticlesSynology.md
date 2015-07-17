@@ -1,4 +1,6 @@
-# Pré-requis
+# Installation sur NAS Synology
+
+## Pré-requis
 
 Avant de commencer l’installation, voici la liste des outils dont vous aurez besoin :
   * La dernière version de ZiHome. L'archive est téléchargeable depuis la page d'accueil : https://code.google.com/p/interface-utilisateur-domotique-zibase/
@@ -22,8 +24,8 @@ Le NAS doit ensuite être configuré avec les paramètres suivants :
   * Si vous ne maîtrisez par la commande vi, vous pouvez essayé d'installer Config File Editor qui servira pour modifier les fichiers de configuration comme le fichier crontab. La procédure d’installation est décrite sur cette page : http://www.sil51.com/informatique/ds1812/65-ds1812-config-file-editor.html. Pour l’utilisation de ce logiciel décocher la case « Améliorer la protection contre les falsifications de requêtes inter-site » puis utiliser Config File Editor à partir du compte utilisateur admin :
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology7.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology7.png)
 
-# Installation de l’interface
-## Installation de www
+## Installation de l’interface
+### Installation de www
 Avec un explorateur Windows copier le répertoire www dans \\votreNAS\web. Lors de la première connexion avec votre navigateur internet préféré une page de renseignement s’affiche, ce qui permettra de remplir automatiquement le fichier \\votreNAS \web\www\config\conf\_zibase.php. Ce fichier peut être modifié ultérieurement en cas de problème ou de changement de configuration :
 
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology8.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology8.png)
@@ -33,7 +35,7 @@ Si tout se passe bien, voici le message qui sera affiché :
 
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology9.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Synology9.png)
 
-## Description du fichier config\_zibase.php
+### Description du fichier config\_zibase.php
 Ce descriptif est donné de manière informative. Normalement, il n'est pas nécessaire d'éditer ce fichier à la main.
 
 ```
@@ -43,7 +45,7 @@ $hote = 'localhost'; // Il s'agit de l'adresse du serveur Mysql
 $base = 'zibase'; // Il s'agit du nom de la base Mysql associé à votre interface 
 ```
 
-## Installation du répertoire bin
+### Installation du répertoire bin
   * Avec un explorateur Windows, créer le répertoire « InterfaceZibase » dans \\votreNAS\Scripts\
   * Avec un explorateur Windows, copier le répertoire bin dans \\votreNAS\Scripts\InterfaceZibase\
   * Puis se connecter au NAS en SSH avec PuTTY en saisissant les champs Host name, Port Saved sessions et en cliquant sur SSH puis sur save pour sauver la configuration et pour finir open :
@@ -62,7 +64,7 @@ cd /volume1/Scripts/InterfaceZibase/bin/
   * Vous pouvez fermer PuTTY
   * Redémarrer le NAS via le DSM pour prendre en compte la nouvelle configuration.
 
-# Mise à jour de la base de données
+## Mise à jour de la base de données
 En cas de mise à jour du site suite à une évolution, vous serez peut être amené à importer un fichier updatex.sql. Voici comment faire :
   * Aller à l’adresse : http://IPduNAS/phpMyAdmin
   * Renseigner l’utilisateur ainsi que son mot de passe (le même décrit dans « Installation de www »).
