@@ -9,7 +9,7 @@ Les coordonnées sont globales au plan (les stickers peuvent donc être à cheva
 Pour le champ condition, il faut mettre une expression conditionnelle javascript en utilisant les fonctions détaillées au chapitre ci-dessous.
 
 # Fonctions
-
+## Descriptions
   * `jour()` : Renvoie vrai s'il fait jour
   * `nuit()` : Renvoie vrai s'il fait nuit
   * `temperature("nom capteur")` : Renvoie la température (degrés)
@@ -28,10 +28,6 @@ Pour le champ condition, il faut mettre une expression conditionnelle javascript
   * Afficher le sticker s'il fait nuit et que l'interrupteur du salon est allumé : `nuit() && actionneur("interrupteur salon")`
   * Afficher le sticker s'il fait jour et que l'interrupteur du salon est éteint : `jour() && ! actionneur("interrupteur salon")`
   * Afficher le sticker si l'hygrometrie renvoyé par le capteur appelé SdB est > 80 : `hygrometrie("SdB") > 80`
-
-# Configuration
-
-A compléter
 
 # Idées d'utilisation
 
