@@ -1,15 +1,15 @@
 
 # Introduction
 
-Dans cette partie, vous aller pouvoir créer un ou plusieurs nouvel utilisateur, mettre en place l'**auto-connexion**
+Dans cette partie, vous aller pouvoir créer un ou plusieurs nouvel utilisateur et mettre en place l'**auto-connexion**
 
-**Les type de droit de ZiHome**
+Les type de droit de ZiHome :
 
-**invite :** consultation uniquement
+- **invite :** consultation uniquement
 
-**utilisateur :** accès aux modifications mais pas au menu d'administration
+- **utilisateur :** accès aux modifications mais pas au menu d'administration
 
-**administrateur :** accès a tout y compris le menu d'administration
+- **administrateur :** accès a tout y compris le menu d'administration
 
 
 # Configuration
@@ -28,17 +28,12 @@ ici pour créer un nouvel user
 
 ![http://img15.hostingpics.net/pics/960805uservide.jpg](http://img15.hostingpics.net/pics/960805uservide.jpg)
 
-<br><b>Login</b>   // on renseigne le nom du nouvel utilisateur<br>
-<br>
-<br><b>Mot de passe</b>   // on renseigne le mot de passe pour le nouvel utilisateur<br>
-<br>
-<br><b>Confirmation</b>   // on confirme le mot de passe pour le nouvel utilisateur<br>
-<br>
-<br><b>Droits</b>   // on sélectionne les droits <b>Administration</b> ou des droits <b>Utilisateur</b>
-
-<br><b>Styles CSS</b>   // on sélectionne un styles CSS , <b>Default</b> ou <b>Style</b>
-
-<br><b>Page d'accueil</b>  // on sélectionne la page par défaut du nouvel utilisateur<br>
+- **Login :** on renseigne le nom du nouvel utilisateur<br>
+- **Mot de passe :** on renseigne le mot de passe pour le nouvel utilisateur<br>
+- **Confirmation :** on confirme le mot de passe pour le nouvel utilisateur<br>
+- **Droits :** on sélectionne les droits <b>Administration</b> ou des droits <b>Utilisateur</b>
+- **Styles CSS :** on sélectionne un styles CSS , <b>Default</b> ou <b>Style</b>
+- **Page d'accueil :** on sélectionne la page par défaut du nouvel utilisateur<br>
 <br>
 une fois validé, on obtient ceci ( mais avec vos infos bien sur)<br>
 <br>
@@ -46,9 +41,8 @@ une fois validé, on obtient ceci ( mais avec vos infos bien sur)<br>
 
 Pour supprimer un utilisateur cliquer sur <b>Supprimer</b>.<br>
 <br>
-ATTENTION A CE QU'Y IL AI TOUJOURS UN USER (en admin) SINON VOUS PERDEZ L'ADMINISTRATION VOIR MEME L'ACCES DU SITE <br>
-<br>
-<br>
+**ATTENTION A CE QU'Y IL AI TOUJOURS UN USER (en admin) SINON VOUS PERDEZ L'ADMINISTRATION VOIR MEME L'ACCES DU SITE**
+
 <h2>Création de l'auto-connexion</h2>
 
 Pour créer une connexion automatique a ZiHome<br>
@@ -57,7 +51,7 @@ Pour créer une connexion automatique a ZiHome<br>
 
 renseigner l'information demander<br>
 <br>
-<b>Description</b>    // nom pour la connexion automatique<br>
+- **Description :** nom pour la connexion automatique<br>
 <br>
 Ci dessous on aperçoit que le compte <b>Admin</b> a créer une connexion automatique avec un nom d'<b>autoconnexion</b>
 
