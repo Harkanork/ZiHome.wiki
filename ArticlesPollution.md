@@ -22,14 +22,14 @@ et enfin paramétrez l'application. Connectez vous au site, cliquez sur l'icone 
 
 ![http://img15.hostingpics.net/pics/347036pollutionparaweb.jpg](http://img15.hostingpics.net/pics/347036pollutionparaweb.jpg)
 
-**Icone pollution :** active ou désactive l'icone pollution du plan, puis on valide
+- **Icone pollution :** active ou désactive l'icone pollution du plan, puis on valide
 
-**Icone pollution largeur :** Renseigne la largeur de l'icone pollution, puis on valide
+- **Icone pollution largeur :** Renseigne la largeur de l'icone pollution, puis on valide
 
-**Icone pollution hauteur :** Renseigne la hauteur de l'icone pollution, puis on valide
+- **Icone pollution hauteur :** Renseigne la hauteur de l'icone pollution, puis on valide
 
-**Icone pollution droite :** Renseigne la localisation par rapport au plan, puis on valide
+- **Icone pollution droite :** Renseigne la localisation par rapport au plan, puis on valide
 
-**Icone pollution bas :** Renseigne la localisation par rapport au plan, puis on valide
+- **Icone pollution bas :** Renseigne la localisation par rapport au plan, puis on valide
 
 Voila, il ne reste plus qu'à aller sur le plan et admirer notre icone pollution.
