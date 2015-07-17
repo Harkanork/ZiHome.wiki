@@ -4,14 +4,14 @@
 Page de remontée des messages de la ZIBASE.
 
 
-# Pre requis
+# Prérequis
 
-**Pour Synology**
+## Pour Synology
 
 
-Aller voir la **section INSTALLATION, l'article  [ZiHome / Synology](https://code.google.com/p/interface-utilisateur-domotique-zibase/wiki/ArticlesSynology)**
+Aller voir l'article : [[Installation sur Synology|ArticlesSynology]].
 
-**Pour WampServer**
+##Pour WampServer
 
   * dans php.ini, modifier short\_open\_tag = on
 
@@ -32,7 +32,7 @@ cliquer sur l'onglet **Message Zibase** du menu administration
 
 ![http://img4.hostingpics.net/pics/813434menugaumessa.jpg](http://img4.hostingpics.net/pics/813434menugaumessa.jpg)
 
-vous arriver a une page comme ci dessous
+vous arrivez à une page comme ci-dessous :
 
 ![http://img4.hostingpics.net/pics/491670messa0.jpg](http://img4.hostingpics.net/pics/491670messa0.jpg)
 
