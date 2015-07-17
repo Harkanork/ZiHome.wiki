@@ -9,24 +9,24 @@ Aller dans le menu **Administration** puis cliquer sur l'onglet **Page d'accueil
 
 ![http://img11.hostingpics.net/pics/991089pageaccueilvide.jpg](http://img11.hostingpics.net/pics/991089pageaccueilvide.jpg)
 
-**ON RENSEIGNE:**
+**ON RENSEIGNE :**
 
-**Nom**  //  nom que l'on va donner au module
+- **Nom :**  nom que l'on va donner au module
 
-**Largeur**  // Largeur du module
+- **Largeur :**  Largeur du module
 
-**Hauteur**  // Hauteur du module
+- **Hauteur :**  Hauteur du module
 
-**Position Droite**  // indiquer la position du module sur la page
+- **Position Droite :**   indiquer la position du module sur la page
 
-**Position Bas** // Indiquer la position du module sur la page
+- **Position Bas :**  Indiquer la position du module sur la page
 
 
-**Taille bordure** // Indiquer la taille de la bordure (ne pas remplir si vous ne voulez pas de bordure)
+- **Taille bordure :**  Indiquer la taille de la bordure (ne pas remplir si vous ne voulez pas de bordure)
 
-**Module** //Choisissez le module qui vous intéresse
+- **Module :** Choisissez le module qui vous intéresse
 
-**Options** //Indiquer les options que vous avez envie de rajouter
+- **Options :** Indiquer les options que vous avez envie de rajouter
 
 Et enfin on clique sur **Ajouter**
 
