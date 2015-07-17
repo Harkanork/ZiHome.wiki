@@ -51,9 +51,3 @@ Etat des stocks :
 ## Les 20 derniers mouvements
 
 ![http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Consommables5.png](http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/Consommables5.png)
-
-# Evolutions
-
-# Tips
-
-Néant
