@@ -1,7 +1,5 @@
 #Localisation GPS iPhone et Zibase
 
-# Localisation GPS iPhone et Zibase
-
 <br> <img src='http://wiki.interface-utilisateur-domotique-zibase.googlecode.com/git/images/iphone-1.png' /> <br>
 
 Vous pouvez ici préciser le nom de votre périphérique Icloud,  ainsi que les identifiants de connexion a ce service.<br>
