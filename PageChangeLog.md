@@ -3,7 +3,7 @@ Voici la listes des corrections et des nouveautés par version.
 
 # 1.5
 
-  * Général : Gestion des actionneurs RGB
+  * Plan : Gestion des actionneurs RGB
   * Plan : La mise à jour automatique est désactivée lorsque l'on affiche un graphique
 
 # 1.4
