@@ -25,7 +25,8 @@ ZiHome est une interface utilisateur domotique pour la Zibase.
 
 ## Envoi d'ordres à la Zibase
   * lancement de scénarios ;
-  * activation d'actionneurs.
+  * activation d'actionneurs ;
+  * pilotage des modules RGB.
 
 ## Récupération des messages de la Zibase
   * affichage des derniers messages de la zibase ;
